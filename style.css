@@ -21,4 +21,8 @@ footer {
     color: brown;
 }
 
+ul {
+    display: inline;
+}
+
 /* Alteração para subir branch no remoto */
