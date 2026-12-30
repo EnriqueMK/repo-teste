@@ -1,0 +1,22 @@
+@charset "UTF-8";
+
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: cyan;
+    color: blue;
+}
+
+main {
+    background-color: blueviolet;
+    color: gray;
+}
+
+footer {
+    background-color: tomato;    
+    color: brown;
+}
